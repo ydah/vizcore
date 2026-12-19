@@ -56,7 +56,7 @@ Gem::Specification.new do |spec|
 
   spec.add_dependency "faye-websocket", ">= 0.11", "< 0.14"
   spec.add_dependency "ffi", "~> 1.17"
-  spec.add_dependency "puma", "~> 6.0"
+  spec.add_dependency "puma", ">= 6", "< 9"
   spec.add_dependency "rack", ">= 2.2", "< 3.3"
   spec.add_dependency "thor", "~> 1.3"
 end
