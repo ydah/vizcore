@@ -1,27 +1,21 @@
-<div align="center">
-
-# Vizcore
+<h1 align="center">
+  <a href="https://ydah.github.io/vizcore/"><img src=".github/gem.svg" width="80" alt=""></a><br>
+  vizcore
+</h1>
 
 <p align="center">
   <a href="https://rubygems.org/gems/vizcore"><img src="https://img.shields.io/gem/v/vizcore?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
-  <a href="https://rubygems.org/gems/vizcore"><img src="https://img.shields.io/gem/dt/vizcore?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
   <a href="vizcore.gemspec"><img src="https://img.shields.io/badge/Ruby-3.2%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.2.0"></a>
   <a href="https://github.com/ydah/vizcore/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/vizcore/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/ydah/vizcore/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/vizcore/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
-  <a href="https://ydah.github.io/vizcore/"><img src="https://img.shields.io/badge/documentation-reference-317a66?style=flat-square" alt="Documentation"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
-  <a href="https://github.com/ydah/vizcore/issues"><img src="https://img.shields.io/github/issues/ydah/vizcore?style=flat-square&amp;label=issues" alt="Open issues"></a>
-</p>
+<p align="center"><a href="https://ydah.github.io/vizcore/">Website</a></p>
 
 <p align="center">
   <a href="#install">Install</a> · <a href="#quick-start">Quick Start</a> · <a href="#documentation">Documentation</a> · <a href="#development">Development</a> · <a href="#license">License</a>
 </p>
 
-</div>
+
 
 Vizcore is a Ruby gem for audio-reactive VJ visuals. Define scenes in Ruby, stream them to a browser renderer, and map audio analysis, beats, MIDI, OSC, and live controls to visual parameters.
 
