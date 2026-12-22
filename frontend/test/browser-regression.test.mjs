@@ -23,7 +23,9 @@ if (chromium) {
     await page.waitForSelector("#vizcore-canvas");
     await page.waitForTimeout(250);
 
-    const stats = await page.evaluate(() => {
+    const stats = await page.evaluate(async () => {
+      // Read inside a frame: the WebGL drawing buffer is cleared once the frame is composited.
+      await new Promise((resolve) => requestAnimationFrame(resolve));
       const canvas = document.querySelector("#vizcore-canvas");
       const gl = canvas?.getContext("webgl2");
       if (!canvas || !gl) return null;
